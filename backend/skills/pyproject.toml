@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genome-skills"
+version = "0.1.0"
+description = "Broussonetia Genome Database Skills —— 通用可复用的 12 个工具集"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Hanying" },
+]
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+# OpenAI Function Calling 支持
+openai = ["openai>=1.0"]
+# HTTP 服务支持
+server = ["fastapi>=0.100", "uvicorn>=0.23"]
+# 测试
+test = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+# 全部
+all = ["openai>=1.0", "fastapi>=0.100", "uvicorn>=0.23", "pytest>=7.0", "pytest-asyncio>=0.21"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["genome_skills*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,3581 @@
+[
+  {
+    "name": "vector",
+    "top_k": 5,
+    "use_hybrid": false,
+    "use_rerank": false,
+    "overall": {
+      "queries": 50,
+      "hit_rate@k": 0.68,
+      "mrr@k": 0.5907,
+      "kw_hit_ratio": 0.471
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@k": 0.9167,
+        "mrr@k": 0.8194,
+        "kw_hit_ratio": 0.6944
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@k": 0.4615,
+        "mrr@k": 0.4231,
+        "kw_hit_ratio": 0.3295
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@k": 0.68,
+        "mrr@k": 0.568,
+        "kw_hit_ratio": 0.4373
+      }
+    },
+    "elapsed_sec": 15.85,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLAST",
+          "Basic Local Alignment",
+          "序列比对"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTN",
+          "核酸",
+          "blastn"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "blast_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTX",
+          "BLASTP",
+          "核酸",
+          "蛋白"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "blast_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "e-value",
+          "E-value",
+          "阈值",
+          "1e-5"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "genomics_terms.md",
+          "blast_guide.md",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "blastn",
+          "blastp",
+          "command",
+          "命令行"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "database_usage.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "构树_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "NCBI",
+          "BLAST",
+          "网址",
+          "URL"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "构树_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "数据库",
+          "NCBI",
+          "GenBank"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "基因",
+          "搜索",
+          "NCBI",
+          "query"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "database_usage.md",
+          "database_usage.md",
+          "database_usage.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "GenBank",
+          "提交",
+          "BankIt",
+          "序列"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "基因组",
+          "下载",
+          "FTP",
+          "Ensembl"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "database_usage.md",
+          "database_usage.md",
+          "research_knowledge.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "relevant": [
+          "ssr_guide.md",
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "SSR",
+          "简单重复序列",
+          "微卫星"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "ssr_guide.md",
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "relevant": [
+          "ssr_guide.md"
+        ],
+        "expected_keywords": [
+          "SSR",
+          "MISA",
+          "步骤",
+          "primer"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "relevant": [
+          "ssr_guide.md"
+        ],
+        "expected_keywords": [
+          "primer",
+          "引物",
+          "Primer3",
+          "SSR"
+        ],
+        "top_sources": [
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "database_usage.md",
+          "database_usage.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "基因组",
+          "size",
+          "Mb"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "database_usage.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "relevant": [
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "Broussonetia",
+          "桑科"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "species_info.md",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "relevant": [
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "Broussonetia papyrifera",
+          "paper mulberry"
+        ],
+        "top_sources": [
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "经济",
+          "用途",
+          "纤维"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "relevant": [
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "分布",
+          "东亚",
+          "中国"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "relevant": [
+          "Xu 等 - 2019",
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "cadmium",
+          "镉",
+          "Cd",
+          "MYB"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "relevant": [
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "BpMYB1",
+          "R2R3-MYB",
+          "DELLA",
+          "Cd"
+        ],
+        "top_sources": [
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "relevant": [
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "BpTT2",
+          "overexpression",
+          "镉",
+          "cadmium"
+        ],
+        "top_sources": [
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "relevant": [
+          "Guo 等 - 2024"
+        ],
+        "expected_keywords": [
+          "NAC",
+          "transcription factor",
+          "家族"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "genomics_terms.md",
+          "genomics_terms.md",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.2,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "环境适应性",
+          "群体"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "relevant": [
+          "Jiao 等 - 2022"
+        ],
+        "expected_keywords": [
+          "类黄酮",
+          "flavonoid",
+          "合成",
+          "biosynthesis"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026"
+        ],
+        "expected_keywords": [
+          "anthocyanin",
+          "花青素",
+          "积累",
+          "synthesis"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "relevant": [
+          "Zhu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "selenium",
+          "硒",
+          "代谢"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "relevant": [
+          "chromosome-level genome"
+        ],
+        "expected_keywords": [
+          "chromosome-level",
+          "染色体",
+          "组装",
+          "assembly"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "relevant": [
+          "Identification and Investigation"
+        ],
+        "expected_keywords": [
+          "seed",
+          "种子",
+          "候选基因",
+          "candidate"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "research_knowledge.md",
+          "database_usage.md",
+          "database_usage.md",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "TPM",
+          "FPKM",
+          "RNA-seq",
+          "归一化"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "PacBio",
+          "SMRT",
+          "长读长",
+          "long read"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "Hi-C",
+          "染色体挂载",
+          "scaffold"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "候选基因",
+          "candidate",
+          "screening"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "relevant": [
+          "Zhu 等 - 2025",
+          "Guo 等 - 2024"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "进化",
+          "phylogenetic",
+          "family"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "构树_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026",
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "anthocyanin",
+          "cadmium",
+          "协同",
+          "synergy"
+        ],
+        "top_sources": [
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "relevant": [
+          "Zhang 等 - 2025",
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "BpTT2",
+          "MYB",
+          "R2R3",
+          "phylogenetic"
+        ],
+        "top_sources": [
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "relevant": [
+          "BpMYB1",
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "R2R3-MYB",
+          "BpMYB1",
+          "BpTT2",
+          "cadmium",
+          "差异"
+        ],
+        "top_sources": [
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "blast_guide.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "构树",
+          "群体",
+          "育种",
+          "breeding"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "database_usage.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.2
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "bHLH",
+          "anthocyanin",
+          "MBW"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "测序深度",
+          "sequencing depth",
+          "GWAS",
+          "覆盖度"
+        ],
+        "top_sources": [
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "relevant": [
+          "chromosome-level genome",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "chromosome",
+          "挂载",
+          "misjoin",
+          "Hi-C"
+        ],
+        "top_sources": [
+          "ssr_guide.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "e-value",
+          "1e-10",
+          "1e-5"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTN",
+          "blastn",
+          "核酸",
+          "nucleotide"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "genomics_terms.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "blast_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTP",
+          "blastp",
+          "蛋白",
+          "protein"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "miRNA",
+          "microRNA",
+          "预测",
+          "预测"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "二代",
+          "三代",
+          "Illumina",
+          "PacBio",
+          "Nanopore"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "genomics_terms.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 0.6
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "PacBio",
+          "纠错",
+          "polishing",
+          "consensus"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "木材",
+          "用途",
+          "经济"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "research_knowledge.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "relevant": [
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "Broussonetia",
+          "属",
+          "种",
+          "分类"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "藤构_genome_anno.html",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "病害",
+          "disease",
+          "pest"
+        ],
+        "top_sources": [
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "Pfam",
+          "蛋白家族",
+          "database"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      }
+    ]
+  },
+  {
+    "name": "hybrid",
+    "top_k": 5,
+    "use_hybrid": true,
+    "use_rerank": false,
+    "overall": {
+      "queries": 50,
+      "hit_rate@k": 0.58,
+      "mrr@k": 0.489,
+      "kw_hit_ratio": 0.4367
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@k": 0.8333,
+        "mrr@k": 0.6389,
+        "kw_hit_ratio": 0.6181
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@k": 0.3846,
+        "mrr@k": 0.3231,
+        "kw_hit_ratio": 0.2487
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@k": 0.56,
+        "mrr@k": 0.5033,
+        "kw_hit_ratio": 0.4473
+      }
+    },
+    "elapsed_sec": 2.4,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLAST",
+          "Basic Local Alignment",
+          "序列比对"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "database_usage.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTN",
+          "核酸",
+          "blastn"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "构树_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTX",
+          "BLASTP",
+          "核酸",
+          "蛋白"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "genomics_terms.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "e-value",
+          "E-value",
+          "阈值",
+          "1e-5"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "genomics_terms.md",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "blastn",
+          "blastp",
+          "command",
+          "命令行"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "NCBI",
+          "BLAST",
+          "网址",
+          "URL"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "blast_guide.md",
+          "blast_guide.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "数据库",
+          "NCBI",
+          "GenBank"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "基因",
+          "搜索",
+          "NCBI",
+          "query"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "database_usage.md",
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "GenBank",
+          "提交",
+          "BankIt",
+          "序列"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "构树_genome_anno.html",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "藤构_genome_anno.html",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "基因组",
+          "下载",
+          "FTP",
+          "Ensembl"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "构树_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "relevant": [
+          "ssr_guide.md",
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "SSR",
+          "简单重复序列",
+          "微卫星"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "research_knowledge.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "relevant": [
+          "ssr_guide.md"
+        ],
+        "expected_keywords": [
+          "SSR",
+          "MISA",
+          "步骤",
+          "primer"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "research_knowledge.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "relevant": [
+          "ssr_guide.md"
+        ],
+        "expected_keywords": [
+          "primer",
+          "引物",
+          "Primer3",
+          "SSR"
+        ],
+        "top_sources": [
+          "ssr_guide.md",
+          "research_knowledge.md",
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "基因组",
+          "size",
+          "Mb"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "database_usage.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "relevant": [
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "Broussonetia",
+          "桑科"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "relevant": [
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "Broussonetia papyrifera",
+          "paper mulberry"
+        ],
+        "top_sources": [
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "经济",
+          "用途",
+          "纤维"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "research_knowledge.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "relevant": [
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "分布",
+          "东亚",
+          "中国"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "relevant": [
+          "Xu 等 - 2019",
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "cadmium",
+          "镉",
+          "Cd",
+          "MYB"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "genomics_terms.md",
+          "构树_genome_anno.html",
+          "database_usage.md",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "relevant": [
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "BpMYB1",
+          "R2R3-MYB",
+          "DELLA",
+          "Cd"
+        ],
+        "top_sources": [
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "relevant": [
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "BpTT2",
+          "overexpression",
+          "镉",
+          "cadmium"
+        ],
+        "top_sources": [
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "relevant": [
+          "Guo 等 - 2024"
+        ],
+        "expected_keywords": [
+          "NAC",
+          "transcription factor",
+          "家族"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "genomics_terms.md",
+          "构树_genome_anno.html",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 0.25,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "环境适应性",
+          "群体"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "species_info.md",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "relevant": [
+          "Jiao 等 - 2022"
+        ],
+        "expected_keywords": [
+          "类黄酮",
+          "flavonoid",
+          "合成",
+          "biosynthesis"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "research_knowledge.md",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "构树_genome_anno.html",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026"
+        ],
+        "expected_keywords": [
+          "anthocyanin",
+          "花青素",
+          "积累",
+          "synthesis"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "构树_genome_hic.html",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "藤构_genome_hic.html",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "relevant": [
+          "Zhu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "selenium",
+          "硒",
+          "代谢"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "genomics_terms.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "relevant": [
+          "chromosome-level genome"
+        ],
+        "expected_keywords": [
+          "chromosome-level",
+          "染色体",
+          "组装",
+          "assembly"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "relevant": [
+          "Identification and Investigation"
+        ],
+        "expected_keywords": [
+          "seed",
+          "种子",
+          "候选基因",
+          "candidate"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "research_knowledge.md",
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "TPM",
+          "FPKM",
+          "RNA-seq",
+          "归一化"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "PacBio",
+          "SMRT",
+          "长读长",
+          "long read"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "Hi-C",
+          "染色体挂载",
+          "scaffold"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "构树_genome_hic.html",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "候选基因",
+          "candidate",
+          "screening"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md",
+          "database_usage.md",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "relevant": [
+          "Zhu 等 - 2025",
+          "Guo 等 - 2024"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "进化",
+          "phylogenetic",
+          "family"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026",
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "anthocyanin",
+          "cadmium",
+          "协同",
+          "synergy"
+        ],
+        "top_sources": [
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "species_info.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "research_knowledge.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "relevant": [
+          "Zhang 等 - 2025",
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "BpTT2",
+          "MYB",
+          "R2R3",
+          "phylogenetic"
+        ],
+        "top_sources": [
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "species_info.md",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "构树_genome_hic.html",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "relevant": [
+          "BpMYB1",
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "R2R3-MYB",
+          "BpMYB1",
+          "BpTT2",
+          "cadmium",
+          "差异"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "构树_genome_hic.html",
+          "genomics_terms.md",
+          "藤构_genome_hic.html",
+          "genomics_terms.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.2
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "构树",
+          "群体",
+          "育种",
+          "breeding"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "blast_guide.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.2
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "bHLH",
+          "anthocyanin",
+          "MBW"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.2,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "测序深度",
+          "sequencing depth",
+          "GWAS",
+          "覆盖度"
+        ],
+        "top_sources": [
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html",
+          "构树_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "relevant": [
+          "chromosome-level genome",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "chromosome",
+          "挂载",
+          "misjoin",
+          "Hi-C"
+        ],
+        "top_sources": [
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "ssr_guide.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "e-value",
+          "1e-10",
+          "1e-5"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "database_usage.md",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTN",
+          "blastn",
+          "核酸",
+          "nucleotide"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "blast_guide.md",
+          "genomics_terms.md"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTP",
+          "blastp",
+          "蛋白",
+          "protein"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "构树_genome_anno.html",
+          "blast_guide.md",
+          "藤构_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "miRNA",
+          "microRNA",
+          "预测",
+          "预测"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "二代",
+          "三代",
+          "Illumina",
+          "PacBio",
+          "Nanopore"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.6
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "PacBio",
+          "纠错",
+          "polishing",
+          "consensus"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "木材",
+          "用途",
+          "经济"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "relevant": [
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "Broussonetia",
+          "属",
+          "种",
+          "分类"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "病害",
+          "disease",
+          "pest"
+        ],
+        "top_sources": [
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "Pfam",
+          "蛋白家族",
+          "database"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md",
+          "blast_guide.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 0.6666666666666666
+      }
+    ]
+  },
+  {
+    "name": "hybrid+rerank",
+    "top_k": 5,
+    "use_hybrid": true,
+    "use_rerank": true,
+    "overall": {
+      "queries": 50,
+      "hit_rate@k": 0.7,
+      "mrr@k": 0.6023,
+      "kw_hit_ratio": 0.5497
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@k": 1.0,
+        "mrr@k": 0.7736,
+        "kw_hit_ratio": 0.6319
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@k": 0.6154,
+        "mrr@k": 0.5256,
+        "kw_hit_ratio": 0.491
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@k": 0.6,
+        "mrr@k": 0.56,
+        "kw_hit_ratio": 0.5407
+      }
+    },
+    "elapsed_sec": 112.72,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLAST",
+          "Basic Local Alignment",
+          "序列比对"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "genomics_terms.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTN",
+          "核酸",
+          "blastn"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "genomics_terms.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTX",
+          "BLASTP",
+          "核酸",
+          "蛋白"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "e-value",
+          "E-value",
+          "阈值",
+          "1e-5"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "blast_guide.md",
+          "genomics_terms.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "blastn",
+          "blastp",
+          "command",
+          "命令行"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "blast_guide.md",
+          "database_usage.md",
+          "genomics_terms.md",
+          "blast_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "NCBI",
+          "BLAST",
+          "网址",
+          "URL"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "genomics_terms.md",
+          "blast_guide.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 0.25,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "数据库",
+          "NCBI",
+          "GenBank"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "genomics_terms.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 0.2,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "基因",
+          "搜索",
+          "NCBI",
+          "query"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "GenBank",
+          "提交",
+          "BankIt",
+          "序列"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "基因组",
+          "下载",
+          "FTP",
+          "Ensembl"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "database_usage.md",
+          "database_usage.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "relevant": [
+          "ssr_guide.md",
+          "database_usage.md"
+        ],
+        "expected_keywords": [
+          "SSR",
+          "简单重复序列",
+          "微卫星"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "genomics_terms.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "relevant": [
+          "ssr_guide.md"
+        ],
+        "expected_keywords": [
+          "SSR",
+          "MISA",
+          "步骤",
+          "primer"
+        ],
+        "top_sources": [
+          "ssr_guide.md",
+          "database_usage.md",
+          "ssr_guide.md",
+          "ssr_guide.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "relevant": [
+          "ssr_guide.md"
+        ],
+        "expected_keywords": [
+          "primer",
+          "引物",
+          "Primer3",
+          "SSR"
+        ],
+        "top_sources": [
+          "ssr_guide.md",
+          "database_usage.md",
+          "genomics_terms.md",
+          "ssr_guide.md",
+          "ssr_guide.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "基因组",
+          "size",
+          "Mb"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "genomics_terms.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "relevant": [
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "Broussonetia",
+          "桑科"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "relevant": [
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "Broussonetia papyrifera",
+          "paper mulberry"
+        ],
+        "top_sources": [
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "经济",
+          "用途",
+          "纤维"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "research_knowledge.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "relevant": [
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "分布",
+          "东亚",
+          "中国"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "relevant": [
+          "Xu 等 - 2019",
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "cadmium",
+          "镉",
+          "Cd",
+          "MYB"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "relevant": [
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "BpMYB1",
+          "R2R3-MYB",
+          "DELLA",
+          "Cd"
+        ],
+        "top_sources": [
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "relevant": [
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "BpTT2",
+          "overexpression",
+          "镉",
+          "cadmium"
+        ],
+        "top_sources": [
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "relevant": [
+          "Guo 等 - 2024"
+        ],
+        "expected_keywords": [
+          "NAC",
+          "transcription factor",
+          "家族"
+        ],
+        "top_sources": [
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "genomics_terms.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.6666666666666666
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "环境适应性",
+          "群体"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "relevant": [
+          "Jiao 等 - 2022"
+        ],
+        "expected_keywords": [
+          "类黄酮",
+          "flavonoid",
+          "合成",
+          "biosynthesis"
+        ],
+        "top_sources": [
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026"
+        ],
+        "expected_keywords": [
+          "anthocyanin",
+          "花青素",
+          "积累",
+          "synthesis"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "relevant": [
+          "Zhu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "selenium",
+          "硒",
+          "代谢"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "relevant": [
+          "chromosome-level genome"
+        ],
+        "expected_keywords": [
+          "chromosome-level",
+          "染色体",
+          "组装",
+          "assembly"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "species_info.md",
+          "species_info.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "relevant": [
+          "Identification and Investigation"
+        ],
+        "expected_keywords": [
+          "seed",
+          "种子",
+          "候选基因",
+          "candidate"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "genomics_terms.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "TPM",
+          "FPKM",
+          "RNA-seq",
+          "归一化"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "PacBio",
+          "SMRT",
+          "长读长",
+          "long read"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "Hi-C",
+          "染色体挂载",
+          "scaffold"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.3333333333333333
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "候选基因",
+          "candidate",
+          "screening"
+        ],
+        "top_sources": [
+          "database_usage.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "database_usage.md",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "relevant": [
+          "Zhu 等 - 2025",
+          "Guo 等 - 2024"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "进化",
+          "phylogenetic",
+          "family"
+        ],
+        "top_sources": [
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026",
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "anthocyanin",
+          "cadmium",
+          "协同",
+          "synergy"
+        ],
+        "top_sources": [
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "relevant": [
+          "Zhang 等 - 2025",
+          "BpMYB1"
+        ],
+        "expected_keywords": [
+          "BpTT2",
+          "MYB",
+          "R2R3",
+          "phylogenetic"
+        ],
+        "top_sources": [
+          "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "relevant": [
+          "BpMYB1",
+          "Zhang 等 - 2025"
+        ],
+        "expected_keywords": [
+          "R2R3-MYB",
+          "BpMYB1",
+          "BpTT2",
+          "cadmium",
+          "差异"
+        ],
+        "top_sources": [
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "species_info.md",
+          "blast_guide.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.4
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025"
+        ],
+        "expected_keywords": [
+          "GWAS",
+          "构树",
+          "群体",
+          "育种",
+          "breeding"
+        ],
+        "top_sources": [
+          "ssr_guide.md",
+          "research_knowledge.md",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 0.4
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "relevant": [
+          "Yu 等 - 2025",
+          "Yu 等 - 2026"
+        ],
+        "expected_keywords": [
+          "MYB",
+          "bHLH",
+          "anthocyanin",
+          "MBW"
+        ],
+        "top_sources": [
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Yu 等 - 2025 - Comprehensive metabolomic and transcriptomic analyses of the anthocyanin accumulation mechanism in t.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Yu 等 - 2026 - Integrated metabolomics and transcriptomics analyses reveal the molecular mechanism of anthocyanin a.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "relevant": [
+          "Liu 等 - 2025",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "测序深度",
+          "sequencing depth",
+          "GWAS",
+          "覆盖度"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "relevant": [
+          "chromosome-level genome",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "chromosome",
+          "挂载",
+          "misjoin",
+          "Hi-C"
+        ],
+        "top_sources": [
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "ssr_guide.md"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.25
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "e-value",
+          "1e-10",
+          "1e-5"
+        ],
+        "top_sources": [
+          "genomics_terms.md",
+          "database_usage.md",
+          "blast_guide.md",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf"
+        ],
+        "hit": 1,
+        "mrr": 0.3333333333333333,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTN",
+          "blastn",
+          "核酸",
+          "nucleotide"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "relevant": [
+          "blast_guide.md"
+        ],
+        "expected_keywords": [
+          "BLASTP",
+          "blastp",
+          "蛋白",
+          "protein"
+        ],
+        "top_sources": [
+          "blast_guide.md",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "miRNA",
+          "microRNA",
+          "预测",
+          "预测"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.75
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "二代",
+          "三代",
+          "Illumina",
+          "PacBio",
+          "Nanopore"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.6
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "relevant": [
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "PacBio",
+          "纠错",
+          "polishing",
+          "consensus"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "构树_genome_hic.html",
+          "藤构_genome_hic.html",
+          "构树_genome_hic.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md",
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "木材",
+          "用途",
+          "经济"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md"
+        ],
+        "hit": 1,
+        "mrr": 1.0,
+        "kw_ratio": 0.5
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "relevant": [
+          "species_info.md"
+        ],
+        "expected_keywords": [
+          "Broussonetia",
+          "属",
+          "种",
+          "分类"
+        ],
+        "top_sources": [
+          "research_knowledge.md",
+          "species_info.md",
+          "species_info.md",
+          "species_info.md",
+          "research_knowledge.md"
+        ],
+        "hit": 1,
+        "mrr": 0.5,
+        "kw_ratio": 1.0
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "relevant": [
+          "research_knowledge.md"
+        ],
+        "expected_keywords": [
+          "构树",
+          "病害",
+          "disease",
+          "pest"
+        ],
+        "top_sources": [
+          "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "relevant": [
+          "database_usage.md",
+          "genomics_terms.md"
+        ],
+        "expected_keywords": [
+          "Pfam",
+          "蛋白家族",
+          "database"
+        ],
+        "top_sources": [
+          "构树_genome_anno.html",
+          "藤构_genome_anno.html",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "Xu 等 - 2019 - New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra.pdf",
+          "构树_genome_anno.html"
+        ],
+        "hit": 0,
+        "mrr": 0.0,
+        "kw_ratio": 0.6666666666666666
+      }
+    ]
+  }
+]

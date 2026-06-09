@@ -1,0 +1,2024 @@
+[
+  {
+    "ablation": "A0",
+    "params": {
+      "use_hybrid": false,
+      "use_rerank": false,
+      "vector_weight": 1.0,
+      "bm25_weight": 0.0,
+      "min_bm25_score": 0.0,
+      "query_feature_routing": false,
+      "doc_type_boost_enabled": false
+    },
+    "overall": {
+      "queries": 50,
+      "hit_rate@5": 0.68,
+      "mrr@5": 0.5907
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@5": 0.9167,
+        "mrr@5": 0.8194
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@5": 0.4615,
+        "mrr@5": 0.4231
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@5": 0.68,
+        "mrr@5": 0.568
+      }
+    },
+    "elapsed_sec": 12.81,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.2
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      }
+    ]
+  },
+  {
+    "ablation": "A1",
+    "params": {
+      "use_hybrid": true,
+      "use_rerank": false,
+      "vector_weight": 0.7,
+      "bm25_weight": 0.3,
+      "min_bm25_score": 0.0,
+      "query_feature_routing": false,
+      "doc_type_boost_enabled": false
+    },
+    "overall": {
+      "queries": 50,
+      "hit_rate@5": 0.66,
+      "mrr@5": 0.513
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@5": 0.9167,
+        "mrr@5": 0.6556
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@5": 0.4615,
+        "mrr@5": 0.4038
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@5": 0.64,
+        "mrr@5": 0.5013
+      }
+    },
+    "elapsed_sec": 2.02,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.2
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.2
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      }
+    ]
+  },
+  {
+    "ablation": "A2",
+    "params": {
+      "use_hybrid": true,
+      "use_rerank": false,
+      "vector_weight": 0.7,
+      "bm25_weight": 0.3,
+      "min_bm25_score": 0.0,
+      "query_feature_routing": false,
+      "doc_type_boost_enabled": false
+    },
+    "overall": {
+      "queries": 50,
+      "hit_rate@5": 0.66,
+      "mrr@5": 0.513
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@5": 0.9167,
+        "mrr@5": 0.6556
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@5": 0.4615,
+        "mrr@5": 0.4038
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@5": 0.64,
+        "mrr@5": 0.5013
+      }
+    },
+    "elapsed_sec": 1.34,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.2
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.2
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      }
+    ]
+  },
+  {
+    "ablation": "A3",
+    "params": {
+      "use_hybrid": true,
+      "use_rerank": true,
+      "vector_weight": 0.7,
+      "bm25_weight": 0.3,
+      "min_bm25_score": 0.0,
+      "query_feature_routing": false,
+      "doc_type_boost_enabled": false
+    },
+    "overall": {
+      "queries": 50,
+      "hit_rate@5": 0.68,
+      "mrr@5": 0.5983
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@5": 1.0,
+        "mrr@5": 0.7847
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@5": 0.5385,
+        "mrr@5": 0.5
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@5": 0.6,
+        "mrr@5": 0.56
+      }
+    },
+    "elapsed_sec": 80.32,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      }
+    ]
+  },
+  {
+    "ablation": "A4",
+    "params": {
+      "use_hybrid": true,
+      "use_rerank": true,
+      "vector_weight": 0.7,
+      "bm25_weight": 0.3,
+      "min_bm25_score": 0.0,
+      "query_feature_routing": true,
+      "doc_type_boost_enabled": false
+    },
+    "overall": {
+      "queries": 50,
+      "hit_rate@5": 0.68,
+      "mrr@5": 0.6017
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@5": 1.0,
+        "mrr@5": 0.7986
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@5": 0.5385,
+        "mrr@5": 0.5
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@5": 0.6,
+        "mrr@5": 0.56
+      }
+    },
+    "elapsed_sec": 65.72,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      }
+    ]
+  },
+  {
+    "ablation": "A5",
+    "params": {
+      "use_hybrid": true,
+      "use_rerank": true,
+      "vector_weight": 0.7,
+      "bm25_weight": 0.3,
+      "min_bm25_score": 0.0,
+      "query_feature_routing": true,
+      "doc_type_boost_enabled": true
+    },
+    "overall": {
+      "queries": 50,
+      "hit_rate@5": 0.68,
+      "mrr@5": 0.6017
+    },
+    "by_difficulty": {
+      "easy": {
+        "queries": 12,
+        "hit_rate@5": 1.0,
+        "mrr@5": 0.7986
+      },
+      "hard": {
+        "queries": 13,
+        "hit_rate@5": 0.5385,
+        "mrr@5": 0.5
+      },
+      "medium": {
+        "queries": 25,
+        "hit_rate@5": 0.6,
+        "mrr@5": 0.56
+      }
+    },
+    "elapsed_sec": 65.45,
+    "per_query": [
+      {
+        "query": "什么是 BLAST?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTN 怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BLASTX 与 BLASTP 区别",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "e-value 阈值怎么设?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "blast 命令行格式",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "blast 在线网址",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.25
+      },
+      {
+        "query": "数据库怎么用?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "怎么搜索基因?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GenBank 提交流程",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "怎么下载参考基因组?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "怎么搜索 SSR 标记?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 搜索步骤",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "SSR 引物设计",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树基因组大小是多少?",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia papyrifera 是什么?",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "paper mulberry 学名",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树的经济用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "构树生态分布",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "镉胁迫相关基因",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "BpMYB1 功能",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "BpTT2 过表达与镉耐受",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "NAC 转录因子家族",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 分析环境适应性",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "类黄酮生物合成",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "花青素积累机制",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 基因家族与硒代谢",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "染色体级别基因组组装",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "种子相关候选基因鉴定",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "TPM 跟 FPKM 区别",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "PacBio 测序原理",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Hi-C 挂载染色体",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "GWAS 信号关联的候选基因怎么筛",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族进化分析",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "花青素与镉耐受的协同",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "BpTT2 与其他 MYB 的关系",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "两个 R2R3-MYB 基因对镉胁迫响应的差异",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树 GWAS 群体如何支持育种",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "MYB 家族与 bHLH 协同调控花青素",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "测序深度对 GWAS 的影响",
+        "difficulty": "hard",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "染色体挂载错误如何识别",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "e-value 小数点",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "query": "核酸序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "蛋白序列比对工具",
+        "difficulty": "easy",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "microRNA 预测",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "二代测序与三代测序区别",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "三代测序纠错",
+        "difficulty": "hard",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "构树木材用途",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 1.0
+      },
+      {
+        "query": "Broussonetia 属内分类",
+        "difficulty": "medium",
+        "hit": 1,
+        "mrr": 0.5
+      },
+      {
+        "query": "paper mulberry 病害",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      },
+      {
+        "query": "Pfam 数据库",
+        "difficulty": "medium",
+        "hit": 0,
+        "mrr": 0.0
+      }
+    ]
+  }
+]

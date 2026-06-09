@@ -1,0 +1,746 @@
+[
+  {
+    "query": "什么是 BLAST？",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.01639344262295082,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "## 什么是 BLAST？  BLAST（Basic Local Alignment Search Tool）是生物信息学中最常用的序列相似性搜索工具。它可以将用户提交的核苷酸或蛋白质序列与数据库中的序列进行比对，找到相似的序列。"
+        },
+        {
+          "rank": 2,
+          "source": "database_usage.md",
+          "page": null,
+          "rrf_score": 0.015877016129032258,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### Q: BLAST结果中的E-value是什么意思？ A: E-value（期望值）表示在随机情况下找到同等或更好比对结果的期望次数。E-value越小，结果越可靠。通常E-value < 1e-5被认为是显著的。"
+        },
+        {
+          "rank": 3,
+          "source": "database_usage.md",
+          "page": null,
+          "rrf_score": 0.015268065268065269,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 3. BLAST工具 (BLAST) - 功能：序列相似性搜索 - 支持三种物种的基因组、CDS和蛋白质数据库 - 可调节E-value和最大结果数 - 路径：/tools/blash"
+        },
+        {
+          "rank": 4,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.015154994259471873,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 常见问题  **Q: 为什么BLAST结果很多？** A: 如果查询序列是重复序列（如端粒重复、转座子），会在基因组中找到大量匹配。可以尝试提高E-value阈值或限制结果数量。  **Q: 如何判断最佳匹配？** A: 综合考虑Identity、E-value、Bit Score和Coverage。通常Identity最高且E-value最小的结果是最佳匹配。  **Q: 不同数据库的B...[+177]"
+        },
+        {
+          "rank": 5,
+          "source": "ssr_guide.md",
+          "page": null,
+          "rrf_score": 0.015058876811594204,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "## 什么是 SSR？  SSR（Simple Sequence Repeat，简单序列重复），也称为微卫星标记（Microsatellite Marker），是基因组中由1-6个核苷酸组成的短序列串联重复形成的DNA片段。SSR标记具有多态性高、共显性、分布广泛、易于检测等优点，是分子标记辅助选择和遗传多样性研究的重要工具。"
+        }
+      ],
+      "elapsed": 13.628
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "## 什么是 BLAST？  BLAST（Basic Local Alignment Search Tool）是生物信息学中最常用的序列相似性搜索工具。它可以将用户提交的核苷酸或蛋白质序列与数据库中的序列进行比对，找到相似的序列。"
+        },
+        {
+          "rank": 2,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### BLASTP - 蛋白质序列 vs 蛋白质数据库 - 适用于蛋白质序列的比对 - 本数据库支持BLASTP"
+        },
+        {
+          "rank": 3,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### BLASTN - 核苷酸序列 vs 核苷酸数据库 - 适用于DNA/RNA序列的比对 - 本数据库支持BLASTN"
+        },
+        {
+          "rank": 4,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### Q: BLAST结果中的E-value是什么意思？ A: E-value（期望值）表示在随机情况下找到同等或更好比对结果的期望次数。E-value越小，结果越可靠。通常E-value < 1e-5被认为是显著的。"
+        },
+        {
+          "rank": 5,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 3. BLAST工具 (BLAST) - 功能：序列相似性搜索 - 支持三种物种的基因组、CDS和蛋白质数据库 - 可调节E-value和最大结果数 - 路径：/tools/blash"
+        }
+      ],
+      "elapsed": 0.025
+    }
+  },
+  {
+    "query": "BLASTN 怎么用？",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.01639344262295082,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### BLASTN - 核苷酸序列 vs 核苷酸数据库 - 适用于DNA/RNA序列的比对 - 本数据库支持BLASTN"
+        },
+        {
+          "rank": 2,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.01575682382133995,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 常见问题  **Q: 为什么BLAST结果很多？** A: 如果查询序列是重复序列（如端粒重复、转座子），会在基因组中找到大量匹配。可以尝试提高E-value阈值或限制结果数量。  **Q: 如何判断最佳匹配？** A: 综合考虑Identity、E-value、Bit Score和Coverage。通常Identity最高且E-value最小的结果是最佳匹配。  **Q: 不同数据库的B...[+177]"
+        },
+        {
+          "rank": 3,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.008064516129032258,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": "### BLASTP - 蛋白质序列 vs 蛋白质数据库 - 适用于蛋白质序列的比对 - 本数据库支持BLASTP"
+        },
+        {
+          "rank": 4,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.007936507936507936,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": "## 什么是 BLAST？  BLAST（Basic Local Alignment Search Tool）是生物信息学中最常用的序列相似性搜索工具。它可以将用户提交的核苷酸或蛋白质序列与数据库中的序列进行比对，找到相似的序列。"
+        },
+        {
+          "rank": 5,
+          "source": "构树_genome_hic.html",
+          "page": null,
+          "rrf_score": 0.007936507936507936,
+          "from_vector": false,
+          "from_bm25": true,
+          "content_preview": "在测序过程中会存在一定的错误率，测序质量值可衡量碱基未正确检出的概率。如果测序错误率用 P 表示，碱基质量值用 Q_score 表示，则有如下关系："
+        }
+      ],
+      "elapsed": 0.024
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### BLASTN - 核苷酸序列 vs 核苷酸数据库 - 适用于DNA/RNA序列的比对 - 本数据库支持BLASTN"
+        },
+        {
+          "rank": 2,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### BLASTP - 蛋白质序列 vs 蛋白质数据库 - 适用于蛋白质序列的比对 - 本数据库支持BLASTP"
+        },
+        {
+          "rank": 3,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "## 什么是 BLAST？  BLAST（Basic Local Alignment Search Tool）是生物信息学中最常用的序列相似性搜索工具。它可以将用户提交的核苷酸或蛋白质序列与数据库中的序列进行比对，找到相似的序列。"
+        },
+        {
+          "rank": 4,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 3. BLAST工具 (BLAST) - 功能：序列相似性搜索 - 支持三种物种的基因组、CDS和蛋白质数据库 - 可调节E-value和最大结果数 - 路径：/tools/blash"
+        },
+        {
+          "rank": 5,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 常见问题  **Q: 为什么BLAST结果很多？** A: 如果查询序列是重复序列（如端粒重复、转座子），会在基因组中找到大量匹配。可以尝试提高E-value阈值或限制结果数量。  **Q: 如何判断最佳匹配？** A: 综合考虑Identity、E-value、Bit Score和Coverage。通常Identity最高且E-value最小的结果是最佳匹配。  **Q: 不同数据库的B...[+177]"
+        }
+      ],
+      "elapsed": 0.015
+    }
+  },
+  {
+    "query": "Broussonetia papyrifera 的耐镉基因有哪些？",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "page": 3,
+          "rrf_score": 0.00819672131147541,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": "-overexpressed B.papyrifera line and the empty vector pROKII-B.papyrifera line.The genomic DNA of B.papyrifera was extracted using the Plant Genomic DNA Kit (DP305, Tiangen Biotech Co., Ltd., Beijing,...[+249]"
+        },
+        {
+          "rank": 2,
+          "source": "species_info.md",
+          "page": null,
+          "rrf_score": 0.00819672131147541,
+          "from_vector": false,
+          "from_bm25": true,
+          "content_preview": "### 分布与生态 - 原产于东亚，广泛分布于中国、日本、韩国、东南亚 - 适应性强，耐干旱、耐贫瘠 - 在中国南北各地均有分布，常见于山坡、路旁、荒地"
+        },
+        {
+          "rank": 3,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 4,
+          "rrf_score": 0.008064516129032258,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": "e content of most ﬂavonoids in female B.papyrifera washigherthanthatinmale(Supplementary Figure S2).Cluster analysis of 192 kinds of ﬂavonoids showed F30 and M30 were located in the same branch, and F...[+268]"
+        },
+        {
+          "rank": 4,
+          "source": "genomics_terms.md",
+          "page": null,
+          "rrf_score": 0.008064516129032258,
+          "from_vector": false,
+          "from_bm25": true,
+          "content_preview": "### 基因 (Gene) 基因组中编码功能性产物（蛋白质或RNA）的DNA片段。每个基因有特定的染色体位置、起始和终止坐标。"
+        },
+        {
+          "rank": 5,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 13,
+          "rrf_score": 0.007936507936507936,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": " Science | www.frontiersin.org[Footer] 13[Header] Flavonoids Biosynthesis of Broussonetia papyrifera[Text] Ghosh, R., Chakraborty, A., Biswas, A.,[NarrativeText] (2021).Identiﬁcation of polyphenols fr...[+289]"
+        }
+      ],
+      "elapsed": 0.043
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "Zhang 等 - 2025 - Mechanisms of BpTT2 overexpression in enhancing cadmium tolerence of broussonetia papyrifera.pdf",
+          "page": 3,
+          "distance": null,
+          "content_preview": "-overexpressed B.papyrifera line and the empty vector pROKII-B.papyrifera line.The genomic DNA of B.papyrifera was extracted using the Plant Genomic DNA Kit (DP305, Tiangen Biotech Co., Ltd., Beijing,...[+249]"
+        },
+        {
+          "rank": 2,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 4,
+          "distance": null,
+          "content_preview": "e content of most ﬂavonoids in female B.papyrifera washigherthanthatinmale(Supplementary Figure S2).Cluster analysis of 192 kinds of ﬂavonoids showed F30 and M30 were located in the same branch, and F...[+268]"
+        },
+        {
+          "rank": 3,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 13,
+          "distance": null,
+          "content_preview": " Science | www.frontiersin.org[Footer] 13[Header] Flavonoids Biosynthesis of Broussonetia papyrifera[Text] Ghosh, R., Chakraborty, A., Biswas, A.,[NarrativeText] (2021).Identiﬁcation of polyphenols fr...[+289]"
+        },
+        {
+          "rank": 4,
+          "source": "species_info.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 基本特征 - 学名：Broussonetia papyrifera (L.) L'Hér. ex Vent. - 科：桑科 (Moraceae) - 属：构属 (Broussonetia) - 中文名：构树、楮树、谷树 - 英文名：Paper Mulberry"
+        },
+        {
+          "rank": 5,
+          "source": "species_info.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 基本特征 - 学名：Broussonetia kaempferi Siebold - 科：桑科 (Moraceae) - 属：构属 (Broussonetia) - 中文名：藤构、葡蟠 - 英文名：Kaempfer's Paper Mulberry"
+        }
+      ],
+      "elapsed": 0.027
+    }
+  },
+  {
+    "query": "paper mulberry cadmium stress",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "page": null,
+          "rrf_score": 0.015388257575757576,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "[Text] Supplementary Material[Text] A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation[Text] Zhenggang Xu1,2, Tianyu Wang1, Siyu Hou 1, Jiyan ...[+180]"
+        },
+        {
+          "rank": 2,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 2,
+          "rrf_score": 0.015289449112978524,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "r previous research found paper mulberry to be a robust accumulator of sele- nium (Chen et al.2022).Although certain structural genes have been observed to participate in selenium metabolism, the gene...[+88]"
+        },
+        {
+          "rank": 3,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 4,
+          "rrf_score": 0.0152073732718894,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": " paper mulberry with its closely related species to compare the genomic evolutionary rela- tionship.The results revealed that paper mulberry NAC had 19, 23, 46, and 10 collinear NAC gene pairs with M....[+134]"
+        },
+        {
+          "rank": 4,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 14,
+          "rrf_score": 0.014938684503901897,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "73-6427.2009.04.029[NarrativeText] Xu, Z., Dong, M., Peng, X., Ku, W., Zhao, Y., and Yang, G.(2019).New insight into the molecular basis of cadmium stress responses of wild paper mulberry plant by tra...[+300]"
+        },
+        {
+          "rank": 5,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 14,
+          "rrf_score": 0.014863387978142076,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "t tissues of the paper mulberry.BMC Plant Biol 14:194.https:// doi.org/ 10.1186/ s12870- 014- 0194-6[NarrativeText] Peng X, Liu H, Chen P et al (2019) A chromosome-scale genome assembly of paper mulbe...[+155]"
+        }
+      ],
+      "elapsed": 0.034
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 14,
+          "distance": null,
+          "content_preview": "t tissues of the paper mulberry.BMC Plant Biol 14:194.https:// doi.org/ 10.1186/ s12870- 014- 0194-6[NarrativeText] Peng X, Liu H, Chen P et al (2019) A chromosome-scale genome assembly of paper mulbe...[+155]"
+        },
+        {
+          "rank": 2,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 4,
+          "distance": null,
+          "content_preview": " paper mulberry with its closely related species to compare the genomic evolutionary rela- tionship.The results revealed that paper mulberry NAC had 19, 23, 46, and 10 collinear NAC gene pairs with M....[+134]"
+        },
+        {
+          "rank": 3,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 2,
+          "distance": null,
+          "content_preview": "r previous research found paper mulberry to be a robust accumulator of sele- nium (Chen et al.2022).Although certain structural genes have been observed to participate in selenium metabolism, the gene...[+88]"
+        },
+        {
+          "rank": 4,
+          "source": "Guo 等 - 2024 - Genome-wide analysis of NAC transcription factors and exploration of candidate genes regulating sele.pdf",
+          "page": 13,
+          "distance": null,
+          "content_preview": " community of paper mulberry silage.Front Microbiol 13:951958.https:// doi.org/ 10.3389/ fmicb.2022.951958 Li Y, Han H, Fu M et al (2023) Genome-wide identification and expres- sion analysis of NAC fa...[+298]"
+        },
+        {
+          "rank": 5,
+          "source": "Zhu 等 - 2025 - Genome-wide identification of MYB gene family and exploration of selenium metabolism-related candida.pdf",
+          "page": 16,
+          "distance": null,
+          "content_preview": "ree blueberry species: detected by transcriptome dataset.BMC Plant Biol 20:250.https:// doi.org/ 10.1186/ s12870- 020- 02461-w Wang R, Wang X, Xiong Y, Cao J, Nussio LG, Ni K, Lin Y, Wang X, Yang F (2...[+110]"
+        }
+      ],
+      "elapsed": 0.022
+    }
+  },
+  {
+    "query": "如何做 SSR 标记搜索？",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "database_usage.md",
+          "page": null,
+          "rrf_score": 0.01639344262295082,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 4. SSR标记搜索 (SSR Finder) - 功能：搜索简单序列重复标记 - 支持指定重复单元和最小重复次数 - 可限定物种范围 - 路径：/tools/ssrfinder"
+        },
+        {
+          "rank": 2,
+          "source": "database_usage.md",
+          "page": null,
+          "rrf_score": 0.016129032258064516,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### Q: 如何选择SSR标记用于实验？ A: 建议选择：1) 重复次数适中的标记（多态性较高）；2) 在目标物种中有分布的标记；3) 如需跨物种比较，选择可转移性高的标记。"
+        },
+        {
+          "rank": 3,
+          "source": "ssr_guide.md",
+          "page": null,
+          "rrf_score": 0.015749007936507936,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 搜索结果解读  每条SSR标记记录包含以下信息：  1. **标记ID (ID)**    - SSR标记的唯一标识符  2. **染色体/序列 (seqid)**    - 标记所在的染色体或scaffold编号  3. **起始位置 (start)**    - SSR在染色体上的起始坐标  4. **终止位置 (end)**    - SSR在染色体上的终止坐标  5. **链方向 ...[+163]"
+        },
+        {
+          "rank": 4,
+          "source": "ssr_guide.md",
+          "page": null,
+          "rrf_score": 0.015749007936507936,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 常见问题  **Q: 为什么搜索不到某些SSR？** A: 可能原因：1) 重复次数低于设定阈值；2) 数据库中该物种的SSR数据未收录；3) 重复单元输入有误。  **Q: SSR标记的重复次数越多越好吗？** A: 不一定。重复次数越多，多态性通常越高，但也可能意味着该区域不稳定。一般来说，二核苷酸重复≥10次、三核苷酸重复≥8次即可用于分子标记研究。  **Q: 如何选择合适的SSR...[+79]"
+        },
+        {
+          "rank": 5,
+          "source": "research_knowledge.md",
+          "page": null,
+          "rrf_score": 0.015154994259471873,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### SSR标记研究 - 全基因组SSR标记的鉴定和开发 - 不同重复类型（单核苷酸到六核苷酸）的分布特征 - SSR标记的跨物种可转移性研究 - 高多态性SSR标记的筛选"
+        }
+      ],
+      "elapsed": 0.03
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 4. SSR标记搜索 (SSR Finder) - 功能：搜索简单序列重复标记 - 支持指定重复单元和最小重复次数 - 可限定物种范围 - 路径：/tools/ssrfinder"
+        },
+        {
+          "rank": 2,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### Q: 如何选择SSR标记用于实验？ A: 建议选择：1) 重复次数适中的标记（多态性较高）；2) 在目标物种中有分布的标记；3) 如需跨物种比较，选择可转移性高的标记。"
+        },
+        {
+          "rank": 3,
+          "source": "ssr_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 搜索结果解读  每条SSR标记记录包含以下信息：  1. **标记ID (ID)**    - SSR标记的唯一标识符  2. **染色体/序列 (seqid)**    - 标记所在的染色体或scaffold编号  3. **起始位置 (start)**    - SSR在染色体上的起始坐标  4. **终止位置 (end)**    - SSR在染色体上的终止坐标  5. **链方向 ...[+163]"
+        },
+        {
+          "rank": 4,
+          "source": "ssr_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 常见问题  **Q: 为什么搜索不到某些SSR？** A: 可能原因：1) 重复次数低于设定阈值；2) 数据库中该物种的SSR数据未收录；3) 重复单元输入有误。  **Q: SSR标记的重复次数越多越好吗？** A: 不一定。重复次数越多，多态性通常越高，但也可能意味着该区域不稳定。一般来说，二核苷酸重复≥10次、三核苷酸重复≥8次即可用于分子标记研究。  **Q: 如何选择合适的SSR...[+79]"
+        },
+        {
+          "rank": 5,
+          "source": "ssr_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### SSR 标记的应用  1. **遗传多样性分析**    - 评估种群内和种群间的遗传变异    - 构建系统发育树  2. **遗传图谱构建**    - 作为分子标记用于遗传连锁分析    - QTL定位  3. **品种鉴定**    - 指纹图谱构建    - 品种真实性鉴定  4. **基因分型 (Genotyping)**    - 个体间遗传差异检测    - 亲子鉴定  5...[+83]"
+        }
+      ],
+      "elapsed": 0.019
+    }
+  },
+  {
+    "query": "BLASTX 与 BLASTP 区别",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.01639344262295082,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### BLASTP - 蛋白质序列 vs 蛋白质数据库 - 适用于蛋白质序列的比对 - 本数据库支持BLASTP"
+        },
+        {
+          "rank": 2,
+          "source": "blast_guide.md",
+          "page": null,
+          "rrf_score": 0.014734561213434454,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "## 什么是 BLAST？  BLAST（Basic Local Alignment Search Tool）是生物信息学中最常用的序列相似性搜索工具。它可以将用户提交的核苷酸或蛋白质序列与数据库中的序列进行比对，找到相似的序列。"
+        },
+        {
+          "rank": 3,
+          "source": "genomics_terms.md",
+          "page": null,
+          "rrf_score": 0.014709063378758382,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### BLAST (Basic Local Alignment Search Tool) 基本局部比对搜索工具，用于在数据库中查找与查询序列相似的序列。"
+        },
+        {
+          "rank": 4,
+          "source": "构树_genome_hic.html",
+          "page": null,
+          "rrf_score": 0.01422275641025641,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "使用软件 HiCExplorer（version: 3.6） (Wolff et al. 2020) 基于 contig 互作强度与位置关系进行绘图，绘图如下："
+        },
+        {
+          "rank": 5,
+          "source": "藤构_genome_hic.html",
+          "page": null,
+          "rrf_score": 0.014021421616358325,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "使用软件 HiCExplorer（version: 3.6） (Wolff et al. 2020) 基于 contig 互作强度与位置关系进行绘图，绘图如下："
+        }
+      ],
+      "elapsed": 0.029
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### BLASTP - 蛋白质序列 vs 蛋白质数据库 - 适用于蛋白质序列的比对 - 本数据库支持BLASTP"
+        },
+        {
+          "rank": 2,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### BLASTN - 核苷酸序列 vs 核苷酸数据库 - 适用于DNA/RNA序列的比对 - 本数据库支持BLASTN"
+        },
+        {
+          "rank": 3,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 常见问题  **Q: 为什么BLAST结果很多？** A: 如果查询序列是重复序列（如端粒重复、转座子），会在基因组中找到大量匹配。可以尝试提高E-value阈值或限制结果数量。  **Q: 如何判断最佳匹配？** A: 综合考虑Identity、E-value、Bit Score和Coverage。通常Identity最高且E-value最小的结果是最佳匹配。  **Q: 不同数据库的B...[+177]"
+        },
+        {
+          "rank": 4,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 3. BLAST工具 (BLAST) - 功能：序列相似性搜索 - 支持三种物种的基因组、CDS和蛋白质数据库 - 可调节E-value和最大结果数 - 路径：/tools/blash"
+        },
+        {
+          "rank": 5,
+          "source": "blast_guide.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "## 什么是 BLAST？  BLAST（Basic Local Alignment Search Tool）是生物信息学中最常用的序列相似性搜索工具。它可以将用户提交的核苷酸或蛋白质序列与数据库中的序列进行比对，找到相似的序列。"
+        }
+      ],
+      "elapsed": 0.021
+    }
+  },
+  {
+    "query": "GenBank 提交流程",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "page": 3,
+          "rrf_score": 0.00819672131147541,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": "h were associated with five target genes (Bp10g0541, Bp10g0542, Bp10g0545, Bp10g0547 and Bp10g0551).The genes Bp10g0541, and Bp10g0542 were linked to SNP 10:7140054, whereas Bp10g0545, Bp10g0547 and B...[+247]"
+        },
+        {
+          "rank": 2,
+          "source": "构树_genome_anno.html",
+          "page": null,
+          "rrf_score": 0.00819672131147541,
+          "from_vector": false,
+          "from_bm25": true,
+          "content_preview": "基因组注释包括：1）重复序列注释；2）基因注释（基因结构预测和基因功能注释）；3）非编码RNA注释。生信注释流程见下图："
+        },
+        {
+          "rank": 3,
+          "source": "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "page": 5,
+          "rrf_score": 0.008064516129032258,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": " Gene function[Text] Bp10g0541 Bp10g0542 Bp10g0545 Bp10g0547 Bp10g0551 Bp10g0817 Bp12g0975 Bp12g0976[Text] K + QK K + QK K + QK K + QK K + QK QK + FarmCPU K + FarmCPU K + FarmCPU[Text] 7140054 7140054...[+246]"
+        },
+        {
+          "rank": 4,
+          "source": "藤构_genome_anno.html",
+          "page": null,
+          "rrf_score": 0.008064516129032258,
+          "from_vector": false,
+          "from_bm25": true,
+          "content_preview": "基因组注释包括：1）重复序列注释；2）基因注释（基因结构预测和基因功能注释）；3）非编码RNA注释。生信注释流程见下图："
+        },
+        {
+          "rank": 5,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 13,
+          "rrf_score": 0.007936507936507936,
+          "from_vector": true,
+          "from_bm25": false,
+          "content_preview": "11).KOBAS 2.0: a web server for annotation and identiﬁcation of enriched pathways and diseases.Nucl.Acids Res.39(suppl_2), w316–w322.doi: 10.1093/nar/gkr483[Text] Dai, X., Liu,[Title] J., and Li, S.[T...[+223]"
+        }
+      ],
+      "elapsed": 0.025
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "page": 3,
+          "distance": null,
+          "content_preview": "h were associated with five target genes (Bp10g0541, Bp10g0542, Bp10g0545, Bp10g0547 and Bp10g0551).The genes Bp10g0541, and Bp10g0542 were linked to SNP 10:7140054, whereas Bp10g0545, Bp10g0547 and B...[+247]"
+        },
+        {
+          "rank": 2,
+          "source": "Liu 等 - 2025 - Genome-wide association study and transcriptome analysis reveal the genetic basis underlying the env.pdf",
+          "page": 5,
+          "distance": null,
+          "content_preview": " Gene function[Text] Bp10g0541 Bp10g0542 Bp10g0545 Bp10g0547 Bp10g0551 Bp10g0817 Bp12g0975 Bp12g0976[Text] K + QK K + QK K + QK K + QK K + QK QK + FarmCPU K + FarmCPU K + FarmCPU[Text] 7140054 7140054...[+246]"
+        },
+        {
+          "rank": 3,
+          "source": "Jiao 等 - 2022 - Integrative metabolome and transcriptome analysis of flavonoid biosynthesis genes in broussonetia pa.pdf",
+          "page": 13,
+          "distance": null,
+          "content_preview": "11).KOBAS 2.0: a web server for annotation and identiﬁcation of enriched pathways and diseases.Nucl.Acids Res.39(suppl_2), w316–w322.doi: 10.1093/nar/gkr483[Text] Dai, X., Liu,[Title] J., and Li, S.[T...[+223]"
+        },
+        {
+          "rank": 4,
+          "source": "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "page": null,
+          "distance": null,
+          "content_preview": "[Table] Constructs Purpose Forward primer Reverse primer BpMYB1 Cloning gene 5’-ATGGGGAGAGCTCCTTGCTG-3’ 5’-TCAAAACTCGGGTGATTCCG-3’ 35S::BpMYB1 Overexpression 5’-ATCGTCTAGAATGGGGAGAGCTCCTTGCTG-3’ 5’-CG...[+300]"
+        },
+        {
+          "rank": 5,
+          "source": "A R2R3-MYB, BpMYB1, from paper mulberry interacts with DELLA protein BpGAI1 in soil cadmium phytoremediation.docx",
+          "page": null,
+          "distance": null,
+          "content_preview": "GATTC-3’ 5’-CGATGAGCTCATGGAGCTGGCAACAACAGT-3’ BpbZIP1 Cloning gene 5′-ATGACGGGAGAAAACTACGA-3′ 5′-TTATAAGCCGCAGAGGGCAC-3′ RANi::BpbZIP1 Suppression/Forward 5′-ATCGTCTAGACCTTCATCAACTGGCAGT-3′ 5′-CGATGGA...[+300]"
+        }
+      ],
+      "elapsed": 0.02
+    }
+  },
+  {
+    "query": "构树的基因组大小是多少？",
+    "hybrid": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "genomics_terms.md",
+          "page": null,
+          "rrf_score": 0.01626123744050767,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 基因组 (Genome) 一个生物体所包含的全部遗传信息（DNA序列）。构树的基因组大小约为330 Mb（百万碱基对）。"
+        },
+        {
+          "rank": 2,
+          "source": "species_info.md",
+          "page": null,
+          "rrf_score": 0.015889029003783105,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "## 构树 (Broussonetia papyrifera)  构树是桑科构属的落叶乔木，是构属植物基因组数据库的主要研究对象。"
+        },
+        {
+          "rank": 3,
+          "source": "database_usage.md",
+          "page": null,
+          "rrf_score": 0.015749007936507936,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 2. 物种信息 (Species Info) - 功能：查看构属各物种的基本信息和统计数据 - 包含：基因组大小、基因数量、SSR标记数量等 - 支持的物种：构树、藤构、小构树"
+        },
+        {
+          "rank": 4,
+          "source": "database_usage.md",
+          "page": null,
+          "rrf_score": 0.015058876811594204,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "## 数据库概述  构属植物基因组数据库（Broussonetia Genome Database, BGDB）是一个专门用于构属植物基因组研究的生物信息学数据库平台。数据库收录了构树、藤构和小构树三种构属植物的基因组数据和分析工具。"
+        },
+        {
+          "rank": 5,
+          "source": "research_knowledge.md",
+          "page": null,
+          "rrf_score": 0.014821272885789015,
+          "from_vector": true,
+          "from_bm25": true,
+          "content_preview": "### 比较基因组学 - 三种构属植物基因组大小相近（300-330 Mb） - 基因数量在22,000-25,000之间 - 基因组间存在高度共线性 - 部分染色体区域存在重排"
+        }
+      ],
+      "elapsed": 0.025
+    },
+    "vector_only": {
+      "results": [
+        {
+          "rank": 1,
+          "source": "genomics_terms.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 基因组 (Genome) 一个生物体所包含的全部遗传信息（DNA序列）。构树的基因组大小约为330 Mb（百万碱基对）。"
+        },
+        {
+          "rank": 2,
+          "source": "research_knowledge.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 比较基因组学 - 三种构属植物基因组大小相近（300-330 Mb） - 基因数量在22,000-25,000之间 - 基因组间存在高度共线性 - 部分染色体区域存在重排"
+        },
+        {
+          "rank": 3,
+          "source": "species_info.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 差异 - 构树分布最广，适应性最强 - 藤构偏向温暖湿润环境 - 小构树较为耐阴 - 基因数量略有差异，构树最多"
+        },
+        {
+          "rank": 4,
+          "source": "database_usage.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "### 2. 物种信息 (Species Info) - 功能：查看构属各物种的基本信息和统计数据 - 包含：基因组大小、基因数量、SSR标记数量等 - 支持的物种：构树、藤构、小构树"
+        },
+        {
+          "rank": 5,
+          "source": "species_info.md",
+          "page": null,
+          "distance": null,
+          "content_preview": "## 构树 (Broussonetia papyrifera)  构树是桑科构属的落叶乔木，是构属植物基因组数据库的主要研究对象。"
+        }
+      ],
+      "elapsed": 0.018
+    }
+  }
+]

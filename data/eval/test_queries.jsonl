@@ -1,0 +1,50 @@
+{"query": "什么是 BLAST?", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["BLAST", "Basic Local Alignment", "序列比对"]}
+{"query": "BLASTN 怎么用?", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["BLASTN", "核酸", "blastn"]}
+{"query": "BLASTX 与 BLASTP 区别", "difficulty": "medium", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["BLASTX", "BLASTP", "核酸", "蛋白"]}
+{"query": "e-value 阈值怎么设?", "difficulty": "medium", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["e-value", "E-value", "阈值", "1e-5"]}
+{"query": "blast 命令行格式", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["blastn", "blastp", "command", "命令行"]}
+{"query": "blast 在线网址", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["NCBI", "BLAST", "网址", "URL"]}
+{"query": "数据库怎么用?", "difficulty": "easy", "relevant_sources": ["database_usage.md"], "expected_keywords": ["数据库", "NCBI", "GenBank"]}
+{"query": "怎么搜索基因?", "difficulty": "medium", "relevant_sources": ["database_usage.md"], "expected_keywords": ["基因", "搜索", "NCBI", "query"]}
+{"query": "GenBank 提交流程", "difficulty": "medium", "relevant_sources": ["database_usage.md"], "expected_keywords": ["GenBank", "提交", "BankIt", "序列"]}
+{"query": "怎么下载参考基因组?", "difficulty": "medium", "relevant_sources": ["database_usage.md"], "expected_keywords": ["基因组", "下载", "FTP", "Ensembl"]}
+{"query": "怎么搜索 SSR 标记?", "difficulty": "easy", "relevant_sources": ["ssr_guide.md", "database_usage.md"], "expected_keywords": ["SSR", "简单重复序列", "微卫星"]}
+{"query": "SSR 搜索步骤", "difficulty": "easy", "relevant_sources": ["ssr_guide.md"], "expected_keywords": ["SSR", "MISA", "步骤", "primer"]}
+{"query": "SSR 引物设计", "difficulty": "medium", "relevant_sources": ["ssr_guide.md"], "expected_keywords": ["primer", "引物", "Primer3", "SSR"]}
+{"query": "构树基因组大小是多少?", "difficulty": "medium", "relevant_sources": ["genomics_terms.md", "species_info.md"], "expected_keywords": ["构树", "基因组", "size", "Mb"]}
+{"query": "Broussonetia papyrifera 是什么?", "difficulty": "easy", "relevant_sources": ["species_info.md", "research_knowledge.md"], "expected_keywords": ["构树", "Broussonetia", "桑科"]}
+{"query": "paper mulberry 学名", "difficulty": "easy", "relevant_sources": ["species_info.md"], "expected_keywords": ["Broussonetia papyrifera", "paper mulberry"]}
+{"query": "构树的经济用途", "difficulty": "medium", "relevant_sources": ["research_knowledge.md", "species_info.md"], "expected_keywords": ["构树", "经济", "用途", "纤维"]}
+{"query": "构树生态分布", "difficulty": "medium", "relevant_sources": ["species_info.md", "research_knowledge.md"], "expected_keywords": ["构树", "分布", "东亚", "中国"]}
+{"query": "镉胁迫相关基因", "difficulty": "medium", "relevant_sources": ["Xu 等 - 2019", "BpMYB1"], "expected_keywords": ["cadmium", "镉", "Cd", "MYB"]}
+{"query": "BpMYB1 功能", "difficulty": "medium", "relevant_sources": ["BpMYB1"], "expected_keywords": ["BpMYB1", "R2R3-MYB", "DELLA", "Cd"]}
+{"query": "BpTT2 过表达与镉耐受", "difficulty": "medium", "relevant_sources": ["Zhang 等 - 2025"], "expected_keywords": ["BpTT2", "overexpression", "镉", "cadmium"]}
+{"query": "NAC 转录因子家族", "difficulty": "medium", "relevant_sources": ["Guo 等 - 2024"], "expected_keywords": ["NAC", "transcription factor", "家族"]}
+{"query": "GWAS 分析环境适应性", "difficulty": "medium", "relevant_sources": ["Liu 等 - 2025"], "expected_keywords": ["GWAS", "环境适应性", "群体"]}
+{"query": "类黄酮生物合成", "difficulty": "medium", "relevant_sources": ["Jiao 等 - 2022"], "expected_keywords": ["类黄酮", "flavonoid", "合成", "biosynthesis"]}
+{"query": "花青素积累机制", "difficulty": "medium", "relevant_sources": ["Yu 等 - 2025", "Yu 等 - 2026"], "expected_keywords": ["anthocyanin", "花青素", "积累", "synthesis"]}
+{"query": "MYB 基因家族与硒代谢", "difficulty": "medium", "relevant_sources": ["Zhu 等 - 2025"], "expected_keywords": ["MYB", "selenium", "硒", "代谢"]}
+{"query": "染色体级别基因组组装", "difficulty": "medium", "relevant_sources": ["chromosome-level genome"], "expected_keywords": ["chromosome-level", "染色体", "组装", "assembly"]}
+{"query": "种子相关候选基因鉴定", "difficulty": "medium", "relevant_sources": ["Identification and Investigation"], "expected_keywords": ["seed", "种子", "候选基因", "candidate"]}
+{"query": "TPM 跟 FPKM 区别", "difficulty": "hard", "relevant_sources": ["genomics_terms.md"], "expected_keywords": ["TPM", "FPKM", "RNA-seq", "归一化"]}
+{"query": "PacBio 测序原理", "difficulty": "hard", "relevant_sources": ["genomics_terms.md"], "expected_keywords": ["PacBio", "SMRT", "长读长", "long read"]}
+{"query": "Hi-C 挂载染色体", "difficulty": "hard", "relevant_sources": ["genomics_terms.md"], "expected_keywords": ["Hi-C", "染色体挂载", "scaffold"]}
+{"query": "GWAS 信号关联的候选基因怎么筛", "difficulty": "hard", "relevant_sources": ["Liu 等 - 2025"], "expected_keywords": ["GWAS", "候选基因", "candidate", "screening"]}
+{"query": "MYB 家族进化分析", "difficulty": "hard", "relevant_sources": ["Zhu 等 - 2025", "Guo 等 - 2024"], "expected_keywords": ["MYB", "进化", "phylogenetic", "family"]}
+{"query": "花青素与镉耐受的协同", "difficulty": "hard", "relevant_sources": ["Yu 等 - 2025", "Yu 等 - 2026", "Zhang 等 - 2025"], "expected_keywords": ["anthocyanin", "cadmium", "协同", "synergy"]}
+{"query": "BpTT2 与其他 MYB 的关系", "difficulty": "hard", "relevant_sources": ["Zhang 等 - 2025", "BpMYB1"], "expected_keywords": ["BpTT2", "MYB", "R2R3", "phylogenetic"]}
+{"query": "两个 R2R3-MYB 基因对镉胁迫响应的差异", "difficulty": "hard", "relevant_sources": ["BpMYB1", "Zhang 等 - 2025"], "expected_keywords": ["R2R3-MYB", "BpMYB1", "BpTT2", "cadmium", "差异"]}
+{"query": "构树 GWAS 群体如何支持育种", "difficulty": "hard", "relevant_sources": ["Liu 等 - 2025"], "expected_keywords": ["GWAS", "构树", "群体", "育种", "breeding"]}
+{"query": "MYB 家族与 bHLH 协同调控花青素", "difficulty": "hard", "relevant_sources": ["Yu 等 - 2025", "Yu 等 - 2026"], "expected_keywords": ["MYB", "bHLH", "anthocyanin", "MBW"]}
+{"query": "测序深度对 GWAS 的影响", "difficulty": "hard", "relevant_sources": ["Liu 等 - 2025", "genomics_terms.md"], "expected_keywords": ["测序深度", "sequencing depth", "GWAS", "覆盖度"]}
+{"query": "染色体挂载错误如何识别", "difficulty": "hard", "relevant_sources": ["chromosome-level genome", "genomics_terms.md"], "expected_keywords": ["chromosome", "挂载", "misjoin", "Hi-C"]}
+{"query": "e-value 小数点", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["e-value", "1e-10", "1e-5"]}
+{"query": "核酸序列比对工具", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["BLASTN", "blastn", "核酸", "nucleotide"]}
+{"query": "蛋白序列比对工具", "difficulty": "easy", "relevant_sources": ["blast_guide.md"], "expected_keywords": ["BLASTP", "blastp", "蛋白", "protein"]}
+{"query": "microRNA 预测", "difficulty": "medium", "relevant_sources": ["genomics_terms.md"], "expected_keywords": ["miRNA", "microRNA", "预测", "预测"]}
+{"query": "二代测序与三代测序区别", "difficulty": "medium", "relevant_sources": ["genomics_terms.md"], "expected_keywords": ["二代", "三代", "Illumina", "PacBio", "Nanopore"]}
+{"query": "三代测序纠错", "difficulty": "hard", "relevant_sources": ["genomics_terms.md"], "expected_keywords": ["PacBio", "纠错", "polishing", "consensus"]}
+{"query": "构树木材用途", "difficulty": "medium", "relevant_sources": ["research_knowledge.md", "species_info.md"], "expected_keywords": ["构树", "木材", "用途", "经济"]}
+{"query": "Broussonetia 属内分类", "difficulty": "medium", "relevant_sources": ["species_info.md"], "expected_keywords": ["Broussonetia", "属", "种", "分类"]}
+{"query": "paper mulberry 病害", "difficulty": "medium", "relevant_sources": ["research_knowledge.md"], "expected_keywords": ["构树", "病害", "disease", "pest"]}
+{"query": "Pfam 数据库", "difficulty": "medium", "relevant_sources": ["database_usage.md", "genomics_terms.md"], "expected_keywords": ["Pfam", "蛋白家族", "database"]}
